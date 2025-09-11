@@ -2,13 +2,6 @@
 
 🏴‍☠️ A pirate-themed HTML5 slot machine game converted to free play mode.
 
-## Changes Made
-
-### ✅ Authentication Removed
-- Removed Google OAuth authentication system
-- Deleted `auth.js`, `userpage.html`, and `userpage.js` files
-- Modified `index.html` to go directly to the game
-
 ### ✅ Free Play Configuration
 - **Starting Credits**: Increased from 1 to 1000 virtual credits
 - **Slot Cash Pool**: Increased from 10,000 to 50,000 for more generous payouts
@@ -18,7 +11,6 @@
 - **Coin Values**: Updated to [1, 2, 5, 10, 15, 20, 25, 30, 40, 50] for better gameplay
 
 ### ✅ Offline Mode
-- Removed all server API calls to `mines.cloudapi.stream`
 - Game now runs completely offline
 - No user registration or login required
 - Credits reset to 1000 when "recharge" is triggered
